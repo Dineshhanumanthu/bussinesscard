@@ -1,0 +1,30 @@
+.main{
+    display : flex;
+    margin : 100px auto auto 100px;
+    border : dotted 4px black;
+    border-radius: 30px;
+    padding : 20px;
+    background : lightgrey;
+    text-align: center;
+    width : 1200px;
+    height: 500px;
+    border-bottom: rgb(234, 178, 94) 8px solid;
+    font-family: verdana, sans-serif;
+
+}
+.image{
+    border : dotted 4px rgb(9, 9, 9);
+    background-color: blanchedalmond 2px ; 
+    border-radius: 20px;
+
+}
+div{
+    margin : 30px;
+}
+.text{
+    margin-top : 70px;
+    font-size : 30px;
+    font-weight: bold;
+    color : rgb(62, 62, 64);
+    font-style: italic;
+}
